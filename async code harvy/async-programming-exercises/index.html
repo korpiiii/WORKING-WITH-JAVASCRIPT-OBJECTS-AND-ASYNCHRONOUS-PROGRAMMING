@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asynchronous Programming Exercises</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>II. ASYNCHRONOUS PROGRAMMING</h1>
+            <p>Promise-based exercises with DOM manipulation</p>
+        </header>
+
+        <!-- Task A -->
+        <div class="task-card">
+            <div class="task-label">TASK A</div>
+            <p class="task-description">Promise that rejects if input is empty, resolves with greeting</p>
+            <input type="text" id="inputA" placeholder="Enter your name" data-testid="input-taskA">
+            <button onclick="runTaskA()" data-testid="button-taskA">Run Task A</button>
+            <div id="outputA" class="output" data-testid="output-taskA"></div>
+        </div>
+
+        <!-- Task B -->
+        <div class="task-card">
+            <div class="task-label">TASK B</div>
+            <p class="task-description">Promise that rejects if empty, resolves after 5 seconds with greeting</p>
+            <input type="text" id="inputB" placeholder="Enter your name" data-testid="input-taskB">
+            <button onclick="runTaskB()" data-testid="button-taskB">Run Task B</button>
+            <div id="outputB" class="output" data-testid="output-taskB"></div>
+        </div>
+
+        <!-- Task C -->
+        <div class="task-card">
+            <div class="task-label">TASK C</div>
+            <p class="task-description">Promise that rejects if empty, resolves after 7 seconds with greeting</p>
+            <input type="text" id="inputC" placeholder="Enter your name" data-testid="input-taskC">
+            <button onclick="runTaskC()" data-testid="button-taskC">Run Task C</button>
+            <div id="outputC" class="output" data-testid="output-taskC"></div>
+        </div>
+
+        <!-- Task D -->
+        <div class="task-card">
+            <div class="task-label">TASK D</div>
+            <p class="task-description">Promise that rejects if empty, resolves with uppercase greeting</p>
+            <input type="text" id="inputD" placeholder="Enter your name" data-testid="input-taskD">
+            <button onclick="runTaskD()" data-testid="button-taskD">Run Task D</button>
+            <div id="outputD" class="output" data-testid="output-taskD"></div>
+        </div>
+
+        <!-- Task E -->
+        <div class="task-card">
+            <div class="task-label">TASK E</div>
+            <p class="task-description">Promise that rejects if empty or less than 5 characters, resolves with uppercase greeting</p>
+            <input type="text" id="inputE" placeholder="Enter your name (5+ chars)" data-testid="input-taskE">
+            <button onclick="runTaskE()" data-testid="button-taskE">Run Task E</button>
+            <div id="outputE" class="output" data-testid="output-taskE"></div>
+        </div>
+
+        <!-- Task F -->
+        <div class="task-card">
+            <div class="task-label">TASK F</div>
+            <p class="task-description">Promise that rejects if empty or less than 5 characters, resolves with reversed greeting</p>
+            <input type="text" id="inputF" placeholder="Enter your name (5+ chars)" data-testid="input-taskF">
+            <button onclick="runTaskF()" data-testid="button-taskF">Run Task F</button>
+            <div id="outputF" class="output" data-testid="output-taskF"></div>
+        </div>
+
+        <!-- Task G -->
+        <div class="task-card">
+            <div class="task-label">TASK G</div>
+            <p class="task-description">Promise that rejects if not integer, resolves with squared number</p>
+            <input type="text" id="inputG" placeholder="Enter a number" data-testid="input-taskG">
+            <button onclick="runTaskG()" data-testid="button-taskG">Run Task G</button>
+            <div id="outputG" class="output" data-testid="output-taskG"></div>
+        </div>
+
+        <!-- Task H -->
+        <div class="task-card">
+            <div class="task-label">TASK H</div>
+            <p class="task-description">Promise that rejects if not integer, resolves after 5 seconds with cubed number</p>
+            <input type="text" id="inputH" placeholder="Enter a number" data-testid="input-taskH">
+            <button onclick="runTaskH()" data-testid="button-taskH">Run Task H</button>
+            <div id="outputH" class="output" data-testid="output-taskH"></div>
+        </div>
+
+        <!-- Task I -->
+        <div class="task-card">
+            <div class="task-label">TASK I</div>
+            <p class="task-description">Promise that rejects if not between 1-10, tracks 3 failed attempts</p>
+            <input type="text" id="inputI" placeholder="Enter a number (1-10)" data-testid="input-taskI">
+            <button onclick="runTaskI()" data-testid="button-taskI">Run Task I</button>
+            <div id="outputI" class="output" data-testid="output-taskI"></div>
+            <div id="attemptsI" class="attempts" data-testid="attempts-taskI">Attempts: 0/3</div>
+        </div>
+    </div>
+
+    <!-- Load all task scripts -->
+    <script src="taskA.js"></script>
+    <script src="taskB.js"></script>
+    <script src="taskC.js"></script>
+    <script src="taskD.js"></script>
+    <script src="taskE.js"></script>
+    <script src="taskF.js"></script>
+    <script src="taskG.js"></script>
+    <script src="taskH.js"></script>
+    <script src="taskI.js"></script>
+</body>
+</html>
